@@ -1,0 +1,16 @@
+.{
+    .name = .tinyexpr,
+    .version = "0.0.0",
+    .fingerprint = 0x5204f29e715a608d,
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{
+        .tinyexpr = .{
+            .url = "git+https://github.com/codeplea/tinyexpr#ba2e32bbcc2d1e644a7e132d24c2f542821cabe0",
+            .hash = "N-V-__8AABaRAQChnKIWjbgQuM1x34Fge_BdIKwbgnwpQXVb",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+    },
+}
